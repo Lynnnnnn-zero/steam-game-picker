@@ -67,11 +67,9 @@ def load_csv(csv_path, db_path):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Load Steam games from CSV into SQLite.")
-    parser.add_argument("--csv", type=Path, required=True, help="Path to the Steam CSV file")
-    parser.add_argument(
-        "--db", type=Path, default=Path("data/steam_games.db"), help="SQLite database path"
-    )
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--csv", type=Path, required=True)
+    parser.add_argument("--db", type=Path, default=Path("data/steam_games.db"))
     args = parser.parse_args()
     count = load_csv(args.csv, args.db)
     print(f"Loaded {count} games from {args.csv} into {args.db}.")
