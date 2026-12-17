@@ -68,7 +68,7 @@ The tests cover parsing, class invariants, filtering, URL deduplication, SQLite 
 After pushing the repository, check that the instructions work in a fresh folder:
 
 ```bash
-git clone YOUR_REPOSITORY_URL steam-game-picker-check
+git clone https://github.com/Lynnnnnn-zero/steam-game-picker.git steam-game-picker-check
 cd steam-game-picker-check
 python3 -m pip install pytest
 python3 download_data.py
